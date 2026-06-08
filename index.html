@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS Motor Bizkaia · Vehículos de ocasión e importación | Ortuella</title>
+<meta name="description" content="PS Motor Bizkaia · Más de 20 años de experiencia en venta de vehículos de ocasión e importación bajo pedido. Coches revisados, garantizados y desinfectados en Ortuella, Bizkaia.">
+<meta property="og:title" content="PS Motor Bizkaia · Vehículos de ocasión e importación">
+<meta property="og:description" content="Coches de ocasión nacionales e importados, revisados y garantizados. +20 años en Ortuella, Bizkaia.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logo-psmotorbizkaia.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header id="header">
+  <div class="container head-inner">
+    <a href="#inicio" class="logo">
+      <img src="assets/logo-psmotorbizkaia.png" alt="PS Motor Bizkaia" class="logo-img">
+    </a>
+    <nav id="nav">
+      <a href="#stock">Vehículos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#financiacion">Financiación</a>
+      <a href="#resenas">Opiniones</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a href="tel:690882523" class="nav-tel">690 88 25 23</a>
+    </nav>
+    <button id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="inicio" class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-photo"></div>
+  <div class="container hero-inner">
+    <p class="hero-eyebrow">+20 años moviendo Bizkaia · Ortuella</p>
+    <h1>Tu próximo coche,<br><span>revisado y garantizado.</span></h1>
+    <p class="hero-sub">Vehículos de ocasión nacionales e importados. Seleccionados uno a uno, entregados revisados, garantizados y desinfectados. Y si no lo tenemos, te lo importamos bajo pedido.</p>
+    <div class="hero-cta">
+      <a href="#stock" class="btn btn-primary">Ver vehículos en stock</a>
+      <a href="https://wa.me/34690882523?text=Hola%20PS%20Motor,%20busco%20un%20coche%20y%20me%20gustar%C3%ADa%20que%20me%20asesor%C3%A9is." target="_blank" class="btn btn-ghost">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+        Cuéntanos qué buscas
+      </a>
+    </div>
+    <ul class="hero-stats">
+      <li><b>+20</b><span>años de experiencia</span></li>
+      <li><b>20</b><span>coches en stock</span></li>
+      <li><b>100%</b><span>revisados y garantizados</span></li>
+      <li><b>UE</b><span>envíos a toda Europa</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<section class="trust">
+  <div class="container trust-inner">
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5 3.8 9.7 9 11 5.2-1.3 9-6 9-11V5z"/><path d="m9 12 2 2 4-4"/></svg><div><b>Garantía incluida</b><span>en todos los vehículos</span></div></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Revisados a fondo</b><span>procedencia e historial</span></div></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M3 13h2l1-5h12l1 5h2M5 13v5h14v-5"/></svg><div><b>Financiación a medida</b><span>hasta 96 meses</span></div></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg><div><b>Importación bajo pedido</b><span>te buscamos el coche ideal</span></div></div>
+  </div>
+</section>
+
+<!-- ===== STOCK ===== -->
+<section id="stock" class="stock">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="kicker">Stock disponible</p>
+      <h2>Nuestros vehículos</h2>
+      <p class="sec-sub">Filtra por marca, combustible, cambio o precio. <b id="count">0</b> vehículos disponibles ahora mismo.</p>
+    </div>
+
+    <div class="filters reveal">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="search" type="search" placeholder="Buscar (Audi, Golf, Porsche, 2018…)">
+      </div>
+      <select id="f-marca"></select>
+      <select id="f-comb">
+        <option value="todos">Combustible</option>
+        <option value="Diésel">Diésel</option>
+        <option value="Gasolina">Gasolina</option>
+        <option value="Híbrido">Híbrido</option>
+      </select>
+      <select id="f-cambio">
+        <option value="todos">Cambio</option>
+        <option value="Manual">Manual</option>
+        <option value="Automático">Automático</option>
+      </select>
+      <select id="f-sort">
+        <option value="relevancia">Destacados primero</option>
+        <option value="precio-asc">Precio: menor a mayor</option>
+        <option value="precio-desc">Precio: mayor a menor</option>
+        <option value="km-asc">Menos kilómetros</option>
+        <option value="anio-desc">Más nuevos</option>
+      </select>
+      <div class="price-filter">
+        <label>Precio máx: <span id="priceOut">Sin límite</span></label>
+        <input id="f-precio" type="range" min="5990" max="54990" step="1000">
+      </div>
+      <button id="reset" class="link">Limpiar</button>
+    </div>
+
+    <div id="grid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ===== SERVICIOS ===== -->
+<section id="servicios" class="servicios">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="kicker">Lo que hacemos por ti</p>
+      <h2>Servicios</h2>
+    </div>
+    <div class="serv-grid">
+      <article class="serv-card reveal">
+        <div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M3 13h2l1-5h12l1 5h2M5 13v5h14v-5M7 18v2M17 18v2"/></svg></div>
+        <h3>Venta de ocasión</h3>
+        <p>Amplio stock de vehículos de todas las marcas, nacionales e importados. Cada coche se entrega revisado, garantizado y completamente desinfectado.</p>
+      </article>
+      <article class="serv-card reveal">
+        <div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M2 12h20M12 2v20M5 5l14 14"/><circle cx="12" cy="12" r="10"/></svg></div>
+        <h3>Importación bajo pedido</h3>
+        <p>¿Buscas un modelo o una configuración concreta que no encuentras aquí? Te lo localizamos e importamos con verificación de procedencia e historial, de forma transparente y segura.</p>
+      </article>
+      <article class="serv-card reveal">
+        <div class="serv-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+        <h3>Financiación a tu medida</h3>
+        <p>Estudiamos la mejor financiación para ti, con cuotas adaptadas y plazos de hasta 96 meses. Calcula tu cuota orientativa en segundos más abajo.</p>
+      </article>
+      <article class="serv-card reveal">
+        <div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <h3>Gestión integral y entrega</h3>
+        <p>Nos ocupamos de homologaciones, transferencias y trámites administrativos. Tú solo te preocupas de disfrutar tu coche. Envíos a toda Europa.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINANCIACIÓN ===== -->
+<section id="financiacion" class="financ">
+  <div class="container financ-inner reveal">
+    <div class="financ-text">
+      <p class="kicker">Calculadora</p>
+      <h2>Calcula tu cuota</h2>
+      <p>Mueve los controles y descubre una cuota mensual orientativa. Luego, dínoslo por WhatsApp y te preparamos una propuesta real sin compromiso.</p>
+      <a href="https://wa.me/34690882523?text=Hola%20PS%20Motor,%20quiero%20una%20propuesta%20de%20financiaci%C3%B3n." target="_blank" class="btn btn-primary">Quiero mi propuesta</a>
+    </div>
+    <div class="calc">
+      <div class="calc-row">
+        <label>Precio del vehículo <b id="c-precio-out">21.990 €</b></label>
+        <input id="c-precio" type="range" min="5990" max="54990" step="500">
+      </div>
+      <div class="calc-row">
+        <label>Entrada <b id="c-entrada-out">20%</b></label>
+        <input id="c-entrada" type="range" min="0" max="60" step="5" value="20">
+      </div>
+      <div class="calc-row">
+        <label>Plazo <b id="c-meses-out">72 meses</b></label>
+        <input id="c-meses" type="range" min="12" max="96" step="12" value="72">
+      </div>
+      <div class="calc-result">
+        <span>Cuota estimada</span>
+        <b><span id="c-cuota">0 €</span>/mes</b>
+      </div>
+      <p class="calc-note">*Cálculo orientativo (TIN 7,95%). No constituye oferta vinculante.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NOSOTROS ===== -->
+<section id="nosotros" class="nosotros">
+  <div class="container nos-inner">
+    <div class="nos-text reveal">
+      <p class="kicker">Sobre nosotros</p>
+      <h2>Más de 20 años de confianza en Ortuella</h2>
+      <p>En PS Motor Bizkaia llevamos más de dos décadas ayudando a las familias y profesionales de la Margen Izquierda a encontrar el coche que necesitan, al precio justo y con la tranquilidad de comprar a alguien de la zona.</p>
+      <p>Seleccionamos personalmente cada vehículo, verificamos su procedencia e historial y lo entregamos revisado, garantizado y desinfectado. Trabajamos cerca, claro y sin letra pequeña: queremos que vuelvas y que nos recomiendes.</p>
+      <ul class="nos-list">
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>Trato directo y cercano, sin intermediarios</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>Precios competitivos y honestos</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>Garantía y revisión en cada coche</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>Importación y envíos a toda Europa</li>
+      </ul>
+    </div>
+    <div class="nos-card reveal">
+      <div class="nos-quote">“Compra con la confianza de un coche revisado y la cercanía de quien te conoce.”</div>
+      <div class="nos-mini">
+        <div><b>20+</b><span>años</span></div>
+        <div><b>1.000+</b><span>clientes</span></div>
+        <div><b>Bizkaia</b><span>Ortuella</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESEÑAS GOOGLE ===== -->
+<section id="resenas" class="resenas">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="kicker">Opiniones reales</p>
+      <h2>Lo que dicen nuestros clientes</h2>
+      <div class="rating-summary">
+        <span class="rating-num">4,3</span>
+        <div>
+          <span class="rating-stars">★★★★★</span>
+          <span class="rating-sub">205 reseñas en <b>Google</b></span>
+        </div>
+        <a class="rating-link" target="_blank" href="https://www.google.com/maps/place/?q=place_id:ChIJwehVht9ZTg0RX83YQfhfTEo">Ver en Google ↗</a>
+      </div>
+    </div>
+    <div id="reviews" class="reviews"></div>
+    <div class="resenas-cta reveal">
+      <a class="btn btn-outline" target="_blank" href="https://search.google.com/local/writereview?placeid=ChIJwehVht9ZTg0RX83YQfhfTEo">Déjanos tu reseña</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section id="contacto" class="contacto">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="kicker">Estamos aquí</p>
+      <h2>Visítanos o escríbenos</h2>
+    </div>
+    <div class="cont-grid">
+      <div class="cont-info reveal">
+        <a class="cont-row" href="tel:690882523"><span class="ci"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><b>690 88 25 23</b><span>Lun–Vie 10–14 / 16–20</span></div></a>
+        <a class="cont-row" href="mailto:psmotorbizkaia@hotmail.com"><span class="ci"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span><div><b>psmotorbizkaia@hotmail.com</b><span>Te respondemos rápido</span></div></a>
+        <div class="cont-row"><span class="ci"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><b>Bilbao Hiribidea, s/n</b><span>48530 Ortuella (Bizkaia)</span></div></div>
+        <div class="cont-row"><span class="ci"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Horario</b><span>Lunes a Viernes · 10:00–14:00 / 16:00–20:00</span></div></div>
+        <a class="btn btn-wa full" target="_blank" href="https://wa.me/34690882523?text=Hola%20PS%20Motor!"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg>Escríbenos por WhatsApp</a>
+      </div>
+
+      <form id="contactForm" class="cont-form reveal">
+        <h3>¿Te ayudamos a encontrar tu coche?</h3>
+        <input name="nombre" required placeholder="Tu nombre">
+        <input name="tel" required placeholder="Tu teléfono">
+        <textarea name="mensaje" required rows="4" placeholder="Cuéntanos qué coche buscas o sobre qué vehículo quieres más info"></textarea>
+        <button type="submit" class="btn btn-primary full">Enviar por WhatsApp</button>
+        <p class="form-note">Al enviar abrirás WhatsApp con tu mensaje listo. Sin spam.</p>
+      </form>
+    </div>
+
+    <div class="map reveal">
+      <iframe title="Ubicación PS Motor Bizkaia en Ortuella" loading="lazy"
+        src="https://www.google.com/maps?q=Bilbao%20Hiribidea%20Ortuella%20Bizkaia&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<section class="cta-banner">
+  <div class="cta-photo"></div>
+  <div class="container cta-inner reveal">
+    <h2>¿No encuentras el coche que buscas?</h2>
+    <p>Te lo localizamos e importamos bajo pedido, revisado y garantizado. Cuéntanos qué necesitas y nos ponemos a buscarlo hoy mismo.</p>
+    <div class="cta-actions">
+      <a href="https://wa.me/34690882523?text=Hola%20PS%20Motor,%20busco%20un%20coche%20concreto%20y%20quiero%20que%20me%20ayud%C3%A9is%20a%20encontrarlo." target="_blank" class="btn btn-wa">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+        Dinos qué buscas
+      </a>
+      <a href="tel:690882523" class="btn btn-light">Llámanos: 690 88 25 23</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container foot-inner">
+    <div class="foot-brand">
+      <img src="assets/logo-psmotorbizkaia.png" alt="PS Motor Bizkaia" class="foot-logo">
+      <div>
+        <b>PS Motor Bizkaia</b>
+        <span>Vehículos de ocasión e importación · Ortuella</span>
+      </div>
+    </div>
+    <nav class="foot-nav">
+      <a href="#stock">Vehículos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#financiacion">Financiación</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="foot-contact">
+      <a href="tel:690882523">690 88 25 23</a>
+      <a href="mailto:psmotorbizkaia@hotmail.com">psmotorbizkaia@hotmail.com</a>
+    </div>
+  </div>
+  <div class="foot-bottom">© <span id="year">2026</span> PS Motor Bizkaia · Todos los derechos reservados</div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a class="wa-float" target="_blank" href="https://wa.me/34690882523?text=Hola%20PS%20Motor!" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.1-.3.3-.1.6.1.3.6 1 1.3 1.7.9.8 1.6 1 1.9 1.2.3.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.4.1.2.1 1-.2 1.5z"/></svg>
+</a>
+
+<!-- Modal ficha -->
+<div id="modal" class="modal"><div id="modal-content" class="modal-box"></div></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
